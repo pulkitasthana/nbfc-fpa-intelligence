@@ -1,0 +1,21 @@
+branch_id,branch_name,state,region,city_tier
+BR001,Mumbai - Andheri,Maharashtra,West,Tier 1
+BR002,Pune - Hinjewadi,Maharashtra,West,Tier 1
+BR003,Ahmedabad - SG Highway,Gujarat,West,Tier 1
+BR004,Surat - Ring Road,Gujarat,West,Tier 2
+BR005,Indore - Vijay Nagar,Madhya Pradesh,West,Tier 2
+BR006,Delhi - Connaught Place,Delhi,North,Tier 1
+BR007,Noida - Sector 62,Uttar Pradesh,North,Tier 1
+BR008,Lucknow - Gomti Nagar,Uttar Pradesh,North,Tier 2
+BR009,Jaipur - Malviya Nagar,Rajasthan,North,Tier 2
+BR010,Chandigarh - Sector 17,Chandigarh,North,Tier 2
+BR011,Bengaluru - Koramangala,Karnataka,South,Tier 1
+BR012,Hyderabad - Madhapur,Telangana,South,Tier 1
+BR013,Chennai - T Nagar,Tamil Nadu,South,Tier 1
+BR014,Coimbatore - RS Puram,Tamil Nadu,South,Tier 2
+BR015,Kochi - MG Road,Kerala,South,Tier 2
+BR016,Kolkata - Salt Lake,West Bengal,East,Tier 1
+BR017,Bhubaneswar - Patia,Odisha,East,Tier 2
+BR018,Patna - Boring Road,Bihar,East,Tier 2
+BR019,Guwahati - GS Road,Assam,East,Tier 2
+BR020,Ranchi - Main Road,Jharkhand,East,Tier 2

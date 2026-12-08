@@ -1,0 +1,5 @@
+product_id,product_name,security_type,base_yield_pct,cost_of_funds_pct,processing_fee_pct,standard_tenure_months
+PRD_PL,Personal Loan,Unsecured,16.5,9.2,2.0,24
+PRD_BL,Business MSME Loan,Unsecured,18.0,9.5,2.5,36
+PRD_GL,Gold Loan,Secured,12.5,8.8,0.5,12
+PRD_VL,Two-Wheeler & Auto Loan,Secured,14.0,9.0,1.5,36
